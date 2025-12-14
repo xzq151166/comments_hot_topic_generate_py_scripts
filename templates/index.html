@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>热门话题</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>热门话题</h1>
+            <div class="controls">
+                <span id="updateInfo">最后更新: --:--:--</span>
+                <button class="btn" id="refreshBtn">刷新</button>
+                <select id="intervalSelect">
+                    <option value="5">5秒</option>
+                    <option value="10">10秒</option>
+                    <option value="30">30秒</option>
+                    <option value="60">1分钟</option>
+                </select>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <table class="topic-table">
+                <thead>
+                    <tr>
+                        <th class="col-rank">排名</th>
+                        <th class="col-title">话题</th>
+                        <th class="col-tags">标签</th>
+                        <th class="col-heat">热度</th>
+                    </tr>
+                </thead>
+                <tbody id="hotList">
+                    <tr>
+                        <td colspan="4" class="loading">正在加载...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

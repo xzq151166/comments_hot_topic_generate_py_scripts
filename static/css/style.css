@@ -1,0 +1,180 @@
+/* 基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 头部样式 */
+.header {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 20px;
+    color: #333;
+    font-weight: normal;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.controls span {
+    font-size: 14px;
+    color: #666;
+}
+
+.btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.controls select {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* 主内容区 */
+.main-content {
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.topic-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.topic-table thead {
+    background: #f8f9fa;
+}
+
+.topic-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: normal;
+    border-bottom: 2px solid #ddd;
+    font-size: 14px;
+}
+
+.topic-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.topic-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+.col-rank {
+    width: 60px;
+    text-align: center;
+}
+
+.col-title {
+    width: auto;
+}
+
+.col-tags {
+    width: 120px;
+}
+
+.col-heat {
+    width: 100px;
+    text-align: right;
+}
+
+.loading {
+    text-align: center;
+    color: #666;
+    padding: 40px;
+}
+
+/* 标签样式 */
+.tag {
+    display: inline-block;
+    padding: 2px 8px;
+    margin-right: 5px;
+    font-size: 12px;
+    border: 1px solid #ddd;
+    background: #f8f9fa;
+    color: #666;
+}
+
+.tag.new {
+    background: #e7f3ff;
+    color: #0066cc;
+    border-color: #b3d9ff;
+}
+
+.tag.hot {
+    background: #fff0e7;
+    color: #cc6600;
+    border-color: #ffcc99;
+}
+
+.tag.boom {
+    background: #ffe7e7;
+    color: #cc0000;
+    border-color: #ff9999;
+}
+
+.tag.rec {
+    background: #e7f0ff;
+    color: #0033cc;
+    border-color: #99b3ff;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .topic-table {
+        font-size: 12px;
+    }
+
+    .topic-table th,
+    .topic-table td {
+        padding: 8px;
+    }
+}
